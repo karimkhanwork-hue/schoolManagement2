@@ -1,0 +1,10 @@
+server:
+  port: 9001
+
+spring:
+  application:
+    name: course-Service
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8084/eureka/
